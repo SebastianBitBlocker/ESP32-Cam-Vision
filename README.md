@@ -30,14 +30,16 @@ python3 -m venv venv
 Then inside venv install modules
 ```console
 pip install -r ESP32-CAM-VISION/requirements.txt   
-```console
+```
 
 ## Set-Up ESP32-CAM
 - Using Arduino IDE
+
 Examples -> ESP32 -> Camera -> Camera Web Server
 
 -- Configure Wifi SSID and Password in `CameraWebServerExample.ino`
 -- Uncomment camera model on board_config.h
+
 ```
 #define CAMERA_MODEL_AI_THINKER // Has PSRAM
 ```
