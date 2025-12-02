@@ -47,16 +47,16 @@ Examples -> ESP32 -> Camera -> Camera Web Server
 ## Configure Stream Quality
 Join Camera IP using web browser, the IP Adress should be shown after upload code to ESP32, in the form `http://192.168.0.69/`.
 Inside, configure quality of the stream on HD and Start Stream
-![Config](Images/camConfig "Cam Stream Settings")
+![Config](Images/camConfig.png "Cam Stream Settings")
 
 ## Configure and Run Python Script
 Inside ```objectDetection.py``` set your Camera IP Adress and then run the script as follows:
 ```console
 python objectDetection.py 
-```console
+```
 
 You should see now a window with Object recognition ! Have fun !
-![detection](Images/detection"Object Recognition using YOLO")
+![detection](Images/detection.png "Object Recognition using YOLO")
 
 
 
