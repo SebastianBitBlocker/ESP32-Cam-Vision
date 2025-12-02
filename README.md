@@ -45,7 +45,7 @@ Examples -> ESP32 -> Camera -> Camera Web Server
 ```
 
 ## Configure Stream Quality
-Join Camera IP using web browser, the IP Adress should be shown after upload code to ESP32, in the form `http://192.168.0.69/`.
+Join Camera IP using web browser, the IP Adress should be shown after upload code to ESP32, in the form `http://192.168.0.NN/`.
 Inside, configure quality of the stream on HD and Start Stream
 ![Config](Images/camConfig.png "Cam Stream Settings")
 
